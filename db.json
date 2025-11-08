@@ -1,0 +1,14 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Notebook Dell",
+      "preco": 4400
+    },
+    {
+      "id": "2",
+      "nome": "Mouse Gamer",
+      "preco": 250
+    }
+  ]
+}

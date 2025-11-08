@@ -1,0 +1,18 @@
+<h2>{{ id ? 'Editar Produto' : 'Novo Produto' }}</h2>
+
+<form (ngSubmit)="salvar()">
+  <label>Nome:</label><br>
+  <input type="text" [(ngModel)]="produto.nome" name="nome" required><br><br>
+
+  <label>Descrição:</label><br>
+  <input type="text" [(ngModel)]="produto.descricao" name="descricao"><br><br>
+
+  <label>Preço:</label><br>
+  <input type="number" [(ngModel)]="produto.preco" name="preco" required><br><br>
+
+  <label>Estoque:</label><br>
+  <input type="number" [(ngModel)]="produto.estoque" name="estoque"><br><br>
+
+  <button type="submit">{{ id ? 'Salvar Alterações' : 'Cadastrar' }}</button>
+  <button type="button" (click)="voltar()">Cancelar</button>
+</form>
